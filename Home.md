@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/arshinmrelju/Arts-Management-System/main/y/assets/Pazhassiraja_College_Pulpally_Logo.png" alt="Pazhassiraja College Logo" width="120">
+  <img src="https://raw.githubusercontent.com/arshinmrelju/unionprc/master/y/assets/Pazhassiraja_College_Pulpally_Logo.png" alt="Pazhassiraja College Logo" width="120">
 </p>
 
 # Pazhassiraja College Fine Arts Management System Wiki
